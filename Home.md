@@ -1,1 +1,4 @@
-Welcome to the mahjong-app wiki!
+## Documents
+
+## Minutes
+
