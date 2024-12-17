@@ -1,1 +1,1 @@
-Welcome to the mahjong-app wiki!
+- [2024/12/17](https://github.com/NelsoNave/mahjong-app/issues/3)
