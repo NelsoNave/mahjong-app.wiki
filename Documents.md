@@ -1,9 +1,12 @@
+<details>
+  <summary>Database</summary>
+  
+  ![Blank diagram](https://github.com/user-attachments/assets/1bc2c06b-360c-413c-915d-4e9053f2ebd3)
 
-![Blank diagram](https://github.com/user-attachments/assets/1bc2c06b-360c-413c-915d-4e9053f2ebd3)
+  ---
 
+  🔗 [Lucidchart Link](https://lucid.app/lucidchart/c0f47628-d0d3-48a3-bccf-a4aec6b2f9b0/edit?invitationId=inv_1edce020-1b6b-4760-99c5-e1ff76c032c4&page=0_0#)
 
+  🔗 [Spredsheet](https://docs.google.com/spreadsheets/d/1SCQ2Ftyk_pZaj1SQVzT-Eyk9Is7JIpAb1hnseZkG5V0/edit?gid=0#gid=0)
 
-
-🔗 [Lucidchart Link](https://lucid.app/lucidchart/c0f47628-d0d3-48a3-bccf-a4aec6b2f9b0/edit?invitationId=inv_1edce020-1b6b-4760-99c5-e1ff76c032c4&page=0_0#)
-
-🔗 [Spredsheet](https://docs.google.com/spreadsheets/d/1SCQ2Ftyk_pZaj1SQVzT-Eyk9Is7JIpAb1hnseZkG5V0/edit?gid=0#gid=0)
+</details>
