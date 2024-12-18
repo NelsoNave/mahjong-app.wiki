@@ -1,1 +1,2 @@
 - [2024/12/17](https://github.com/NelsoNave/mahjong-app/issues/3)
+- [2024/12/18](https://github.com/NelsoNave/mahjong-app/issues/14)
