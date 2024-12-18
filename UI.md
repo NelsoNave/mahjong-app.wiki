@@ -1,0 +1,1 @@
+https://www.figma.com/design/ZfFK6zNp2uFN28EpMaIb3h/Mahjong?node-id=97-2711&t=Vv1YC03T6mMZgTeS-1
