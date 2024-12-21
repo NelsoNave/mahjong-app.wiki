@@ -10,3 +10,10 @@
   🔗 [Spredsheet](https://docs.google.com/spreadsheets/d/1SCQ2Ftyk_pZaj1SQVzT-Eyk9Is7JIpAb1hnseZkG5V0/edit?gid=0#gid=0)
 
 </details>
+<details>
+  <summary>Test cases</summary>
+ 
+
+  🔗 [Spredsheet](https://docs.google.com/spreadsheets/d/1vtdZzT3rG-imUVGPrB3x1vy3PfjPZ0xlGyIFTyi4AZw/edit?usp=sharing)
+
+</details>
