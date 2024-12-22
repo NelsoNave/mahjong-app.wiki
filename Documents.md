@@ -17,3 +17,44 @@
   🔗 [Spredsheet](https://docs.google.com/spreadsheets/d/1vtdZzT3rG-imUVGPrB3x1vy3PfjPZ0xlGyIFTyi4AZw/edit?usp=sharing)
 
 </details>
+
+<details>
+  <summary>Setup Supabase in local</summary>
+ 
+
+## 1. add extensions
+denoland.vscode-deno
+
+## 2. install docker and supabase
+execute following commands one by one.
+
+```
+# install deno
+brew install deno
+# install docker
+brew install --cask docker
+
+# install supabase
+brew install supabase/tap/supabase
+```
+
+## 3. run supabase
+
+```
+supabase start
+```
+
+## 4. update prisma schema
+
+```
+npx prisma db push
+
+npx prisma generate
+```
+
+## 5. prisma studio
+
+[prisma studio](http://127.0.0.1:54323)
+
+
+</details>
