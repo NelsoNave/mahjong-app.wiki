@@ -50,6 +50,9 @@ supabase start
 npx prisma db push
 
 npx prisma generate
+
+# add seeds
+npx prisma db seed
 ```
 
 ## 5. prisma studio
