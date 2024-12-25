@@ -1,4 +1,11 @@
 <details>
+  <summary>Next/React</summary>
+
+  🔗 [Error Handling](https://nextjs.org/docs/app/building-your-application/routing/error-handling)
+
+</details>
+
+<details>
   <summary>Database</summary>
   
   ![Blank diagram](https://github.com/user-attachments/assets/1bc2c06b-360c-413c-915d-4e9053f2ebd3)
