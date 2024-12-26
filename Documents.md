@@ -16,6 +16,13 @@
 
   🔗 [Spredsheet](https://docs.google.com/spreadsheets/d/1SCQ2Ftyk_pZaj1SQVzT-Eyk9Is7JIpAb1hnseZkG5V0/edit?gid=0#gid=0)
 
+## How to Preview Swagger Documentation in VSCode
+1. Install Swagger Viewer Extension
+2. Open Command Palette(Press `Command + Shift + P`)
+3. Run `Swagger Preview`
+4. View the Documentation
+
+
 </details>
 <details>
   <summary>Test cases</summary>
