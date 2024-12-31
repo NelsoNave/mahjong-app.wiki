@@ -7,4 +7,4 @@
 - [2024/12/24](https://github.com/NelsoNave/mahjong-app/issues/31)
 - [2024/12/25](https://github.com/NelsoNave/mahjong-app/issues/34)
 - [2024/12/26](https://github.com/NelsoNave/mahjong-app/issues/39)
-
+- [2024/12/30](https://github.com/NelsoNave/mahjong-app/issues/45)
