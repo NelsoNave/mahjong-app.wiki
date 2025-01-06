@@ -20,5 +20,6 @@
 
 - [2025/01/01](https://github.com/NelsoNave/mahjong-app/issues/48)
 - [2025/01/03](https://github.com/NelsoNave/mahjong-app/issues/50)
+- [2025/01/06](https://github.com/NelsoNave/mahjong-app/issues/53)
 
 </details>
